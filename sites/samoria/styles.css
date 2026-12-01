@@ -73,7 +73,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .botao:active { transform: translateY(1px); }
 .botao--ouro { background: var(--dourado); color: var(--carvao); }
 .botao--ouro:hover { background: #C9AC70; }
-.botao--contorno { border-color: rgba(184, 153, 90, .65); color: var(--branco-quente); }
+.botao--contorno { background: transparent; border-color: rgba(184, 153, 90, .65); color: var(--branco-quente); }
 .botao--contorno:hover { border-color: var(--dourado); background: rgba(184, 153, 90, .1); }
 .botao--whatsapp { background: transparent; border-color: var(--linha-escura); color: var(--branco-quente); margin-top: 32px; }
 .botao--whatsapp svg { width: 20px; height: 20px; fill: var(--dourado); }
