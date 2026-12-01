@@ -15,6 +15,14 @@ Rascunhos, demos e aprovação ficam no **SamoriaHomolog** (GitHub Pages).
 
 Nada é configurado por cliente no painel do Cloudflare, exceto adicionar a zona do domínio uma vez (passo 1 abaixo).
 
+## Sites publicados
+
+| Site | Pasta | Domínio |
+|---|---|---|
+| Samoria Digital Solutions (site da própria empresa) | `sites/samoria/` | https://samoria.com.br (o `www` redireciona) |
+
+O site da Samoria é editado direto aqui (não passa pelo SamoriaHomolog). Contatos, Instagram, Google Analytics e o destino do formulário ficam em `sites/samoria/config.js`. Logos em todas as versões: `sites/samoria/assets/img/logo/`.
+
 ## Publicar um cliente novo
 
 1. **Domínio** (uma vez por cliente, ~5 min):

@@ -1,0 +1,12 @@
+{
+  "name": "Samoria Digital Solutions",
+  "short_name": "Samoria",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#1B1C1A",
+  "theme_color": "#1B1C1A",
+  "icons": [
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

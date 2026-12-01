@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samoria.com.br/sitemap.xml
