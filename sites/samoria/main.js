@@ -28,6 +28,7 @@
     document.querySelectorAll("[data-instagram]").forEach(function (a) { a.href = C.instagram; });
     document.querySelectorAll("[data-instagram-item]").forEach(function (li) { li.hidden = false; });
   }
+  if (C.mostrarPrecos === false) doc.classList.add("sem-precos");
   document.querySelectorAll("[data-ano]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
   /* ---------- Google Analytics (só se configurado) ---------- */
@@ -48,7 +49,7 @@
 
   /* ---------- Cabeçalho: sólido ao rolar ---------- */
   var topo = document.querySelector("[data-topo]");
-  function atualizarTopo() { if (topo) topo.classList.toggle("topo--solido", window.scrollY > 24); }
+  function atualizarTopo() { if (topo && !topo.classList.contains("topo--fixo")) topo.classList.toggle("topo--solido", window.scrollY > 24); }
   atualizarTopo();
   window.addEventListener("scroll", atualizarTopo, { passive: true });
 
@@ -76,7 +77,7 @@
   }
 
   /* ---------- Item do menu da seção atual ---------- */
-  var links = Array.prototype.slice.call(document.querySelectorAll(".menu__lista a"));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.menu__lista a[href^="#"]'));
   var secoes = links.map(function (a) { return document.querySelector(a.getAttribute("href")); }).filter(Boolean);
   if ("IntersectionObserver" in window && secoes.length) {
     var obsMenu = new IntersectionObserver(function (entradas) {
@@ -91,18 +92,69 @@
     secoes.forEach(function (s) { obsMenu.observe(s); });
   }
 
-  /* ---------- Entradas discretas ---------- */
-  var alvos = document.querySelectorAll("[data-revelar], [data-etapas]");
-  if ("IntersectionObserver" in window) {
+  /* ---------- Motion: entradas, linhas e desenhos ---------- */
+  var reduzir = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Elementos em grupo entram em sequência (atraso por posição)
+  var grupos = [
+    ".frente", ".servico", ".pilar", ".compromissos__lista li", ".projeto",
+    ".condicoes__lista li", ".regiao__cidades li", ".etapa", ".canais li", ".atalhos a",
+    ".retrato", ".porque__marca"
+  ];
+  grupos.forEach(function (sel) {
+    var vistos = new Map();
+    document.querySelectorAll(sel).forEach(function (el) {
+      var pai = el.parentElement;
+      var i = vistos.get(pai) || 0;
+      vistos.set(pai, i + 1);
+      el.setAttribute("data-anim", "");
+      el.style.setProperty("--d", Math.min(i, 6) * 90 + "ms");
+    });
+  });
+  // Ícones das soluções: prepara o traço para ser desenhado
+  document.querySelectorAll(".frente__arte svg *").forEach(function (p) {
+    if (typeof p.getTotalLength !== "function") return;
+    try { var L = Math.ceil(p.getTotalLength()); p.style.setProperty("--l", L); p.classList.add("traco"); } catch (e) {}
+  });
+  var alvos = document.querySelectorAll("[data-revelar], [data-etapas], [data-anim]");
+  if ("IntersectionObserver" in window && !reduzir) {
     var obs = new IntersectionObserver(function (entradas) {
       entradas.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add("visivel"); obs.unobserve(e.target); }
       });
-    }, { threshold: 0.15, rootMargin: "0px 0px -8% 0px" });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
     alvos.forEach(function (el) { obs.observe(el); });
   } else {
     alvos.forEach(function (el) { el.classList.add("visivel"); });
   }
+
+  // Linhas do topo acompanham o ponteiro (só desktop, sem "reduzir movimento")
+  var feixe = document.querySelector(".hero__linhas");
+  if (feixe && !reduzir && window.matchMedia("(pointer: fine)").matches) {
+    var alvoX = 0, alvoY = 0, x = 0, y = 0, rodando = false;
+    function passo() {
+      x += (alvoX - x) * 0.06; y += (alvoY - y) * 0.06;
+      feixe.style.transform = "translate3d(" + x.toFixed(2) + "px," + y.toFixed(2) + "px,0)";
+      if (Math.abs(alvoX - x) > 0.1 || Math.abs(alvoY - y) > 0.1) requestAnimationFrame(passo); else rodando = false;
+    }
+    window.addEventListener("pointermove", function (e) {
+      if (window.scrollY > window.innerHeight) return;
+      alvoX = (e.clientX / window.innerWidth - 0.5) * -24;
+      alvoY = (e.clientY / window.innerHeight - 0.5) * -16;
+      if (!rodando) { rodando = true; requestAnimationFrame(passo); }
+    }, { passive: true });
+  }
+
+  // Barra fina de progresso de leitura no topo
+  var barra = document.createElement("div");
+  barra.className = "progresso"; barra.setAttribute("aria-hidden", "true");
+  document.body.appendChild(barra);
+  function progresso() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    barra.style.transform = "scaleX(" + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ")";
+  }
+  progresso();
+  window.addEventListener("scroll", progresso, { passive: true });
+  window.addEventListener("resize", progresso);
 
   /* ---------- Filtro de projetos ---------- */
   var filtros = document.querySelectorAll("[data-filtro]");

@@ -9,15 +9,34 @@
   <meta name="theme-color" content="#1B1C1A">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
 </head>
 <body>
-  <header class="topo topo--solido">
+  <header class="topo topo--solido topo--fixo" data-topo>
     <div class="topo__barra envoltorio">
-      <a class="marca" href="./" aria-label="Samoria Digital Solutions, página inicial">
-        <svg class="marca__simbolo" viewBox="0 0 48 48" aria-hidden="true"><use href="#simbolo"/></svg>
-        <span class="marca__texto"><svg class="marca__nome" aria-hidden="true"><use href="#palavra"/></svg><span class="marca__assinatura">Digital Solutions</span></span>
+      <a class="marca" href="index.html" aria-label="Samoria Digital Solutions, início">
+        <svg class="marca__simbolo" viewBox="0 0 100 100" aria-hidden="true"><use href="#simbolo"/></svg>
+        <span class="marca__texto">
+          <svg class="marca__nome" aria-hidden="true"><use href="#palavra"/></svg>
+          <span class="marca__assinatura">Digital Solutions</span>
+        </span>
       </a>
-      <a class="botao botao--contorno menu__cta" href="./#contato">Fale com um especialista</a>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="index.html#projetos">Projetos</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+        <a class="botao botao--contorno menu__cta" href="index.html#contato">Fale com um especialista</a>
+      </nav>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" data-menu-botao>
+        <span class="menu-botao__linhas" aria-hidden="true"></span>
+        <span class="sr">Abrir menu</span>
+      </button>
     </div>
   </header>
   <main class="pagina">
@@ -55,11 +74,53 @@
     </div>
   </main>
   <footer class="rodape">
-    <div class="envoltorio rodape__base" style="margin-top:0">
-      <p>© 2026 Samoria Digital Solutions. Todos os direitos reservados.</p>
-      <a href="./">Voltar ao início</a>
+    <div class="envoltorio rodape__grade">
+      <div class="rodape__marca">
+        <a class="marca" href="index.html" aria-label="Samoria Digital Solutions, voltar ao início">
+          <svg class="marca__simbolo" viewBox="0 0 100 100" aria-hidden="true"><use href="#simbolo"/></svg>
+          <span class="marca__texto">
+            <svg class="marca__nome" aria-hidden="true"><use href="#palavra"/></svg>
+            <span class="marca__assinatura">Digital Solutions</span>
+          </span>
+        </a>
+        <p>Soluções digitais, dados, automação e inteligência artificial para empresas de Catalão-GO e região.</p>
+      </div>
+      <nav class="rodape__coluna" aria-label="Navegação do rodapé">
+        <h2>Navegação</h2>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="index.html#projetos">Projetos</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="rodape__coluna">
+        <h2>Serviços</h2>
+        <ul>
+          <li><a href="servicos.html#presenca">Sites e presença digital</a></li>
+          <li><a href="servicos.html#vendas">Marketplaces e anúncios</a></li>
+          <li><a href="servicos.html#automacao">Automação e IA</a></li>
+          <li><a href="servicos.html#dados">Dados e Power BI</a></li>
+        </ul>
+      </div>
+      <div class="rodape__coluna">
+        <h2>Contato</h2>
+        <ul>
+          <li><a href="https://wa.me/5562996200224" target="_blank" rel="noopener" data-whatsapp data-whatsapp-numero>(62) 99620-0224</a></li>
+          <li><a href="mailto:contato@samoria.com.br" data-email>contato@samoria.com.br</a></li>
+          <li><a href="https://www.linkedin.com/in/samuel-barbosa-soares/" target="_blank" rel="noopener" data-linkedin>LinkedIn</a></li>
+          <li data-instagram-item hidden><a href="#" target="_blank" rel="noopener" data-instagram>Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="envoltorio rodape__base">
+      <p>© <span data-ano>2026</span> Samoria Digital Solutions. Todos os direitos reservados.</p>
+      <a href="politica-de-privacidade.html">Política de privacidade</a>
     </div>
   </footer>
+
+
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="simbolo" viewBox="0 0 100 100"><defs>
 <linearGradient id="site-fa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9B67C"/><stop offset=".55" stop-color="#C9A56C"/><stop offset="1" stop-color="#B8995A"/></linearGradient>
