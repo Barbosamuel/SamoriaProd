@@ -330,10 +330,13 @@ a.projeto__link:hover h3 { text-decoration-color: var(--dourado); }
 .compromissos__lista p { margin-top: 12px; color: var(--tinta-suave); }
 
 .regiao__grade { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 40px 88px; align-items: center; }
-.regiao__grade p { margin-top: 20px; color: #C9C3B6; max-width: 56ch; }
+.regiao__grade > div > p { margin-top: 20px; color: #C9C3B6; max-width: 56ch; }
 .regiao__cidades { display: flex; flex-wrap: wrap; gap: 10px; }
 .regiao__cidades li { padding: 10px 18px; border: 1px solid rgba(184, 153, 90, .4); border-radius: 999px; font-family: var(--fonte-titulo); font-weight: 500; font-size: .9375rem; }
-.regiao__cidades li:last-child { border-style: dashed; color: #C9C3B6; }
+.regiao__listas { display: grid; gap: 10px; }
+.regiao__rotulo { margin: 0; font-size: .8125rem; color: var(--dourado); font-family: var(--fonte-titulo); font-weight: 500; }
+.regiao__rotulo + .regiao__cidades { margin-bottom: 14px; }
+.regiao__brasil { background: rgba(184, 153, 90, .14); border-color: var(--dourado) !important; }
 
 .chamada { border-top: 1px solid var(--linha-escura); }
 .chamada__grade { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
