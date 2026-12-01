@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Samoria"><polygon points="41,7 19,7 7,20 21,28 26,22 18,18 23,13 41,13" fill="#B8995A"/><polygon points="7,41 29,41 41,28 27,20 22,26 30,30 25,35 7,35" fill="#9C8150"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Samoria"><defs>
+<linearGradient id="s-fa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9B67C"/><stop offset=".55" stop-color="#C9A56C"/><stop offset="1" stop-color="#B8995A"/></linearGradient>
+<linearGradient id="s-fb" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B08F55"/><stop offset=".45" stop-color="#D6B47A"/><stop offset="1" stop-color="#C4A167"/></linearGradient>
+<linearGradient id="s-dobra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8E7041"/><stop offset="1" stop-color="#A8884F"/></linearGradient>
+</defs>
+<polygon points="57.85,6.00 72.24,16.46 30.94,37.50 56.48,56.06 40.63,64.13 15.09,45.58 16.55,27.04" fill="url(#s-fa)"/><polygon points="16.55,27.04 30.94,37.50 15.09,45.58" fill="url(#s-dobra)"/>
+<polygon points="33.78,94.00 19.38,83.54 69.06,58.23 43.52,39.67 59.37,31.60 84.91,50.15 83.45,68.69" fill="url(#s-fb)"/><polygon points="83.45,68.69 69.06,58.23 84.91,50.15" fill="url(#s-dobra)" opacity=".85"/></svg>

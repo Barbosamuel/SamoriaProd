@@ -84,10 +84,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* ---------- Marca ---------- */
 .marca { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
-.marca__simbolo { width: 34px; height: 34px; flex: none; }
+.marca__simbolo { width: 40px; height: 40px; flex: none; }
+.marca__texto { padding-left: 12px; border-left: 1px solid rgba(184, 153, 90, .55); }
 .marca__texto { display: flex; flex-direction: column; line-height: 1; }
-.marca__nome { font-family: var(--fonte-titulo); font-weight: 400; font-size: 1.25rem; letter-spacing: .26em; color: var(--branco-quente); }
-.marca__assinatura { font-family: var(--fonte-titulo); font-weight: 500; font-size: .5625rem; letter-spacing: .36em; text-transform: uppercase; color: var(--dourado); margin-top: 6px; }
+.marca__nome { display: block; width: 7.6rem; height: auto; aspect-ratio: 5768 / 740; color: var(--branco-quente); }
+.marca__assinatura { font-family: var(--fonte-titulo); font-weight: 500; font-size: .5rem; letter-spacing: .3em; margin-right: -.3em; text-transform: uppercase; color: var(--dourado); margin-top: 7px; white-space: nowrap; }
 
 /* ---------- Cabeçalho ---------- */
 .topo { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background-color .35s var(--suave), border-color .35s var(--suave), backdrop-filter .35s; border-bottom: 1px solid transparent; }
@@ -365,8 +366,9 @@ a.projeto__link:hover h3 { text-decoration-color: var(--dourado); }
 @media (max-width: 640px) {
   body { font-size: 1rem; }
   .topo__barra { height: 68px; }
-  .marca__simbolo { width: 30px; height: 30px; }
-  .marca__nome { font-size: 1.0625rem; }
+  .marca__simbolo { width: 34px; height: 34px; }
+  .marca__nome { width: 6.4rem; }
+  .marca__assinatura { font-size: .4375rem; letter-spacing: .24em; margin-right: -.24em; }
   .hero__conteudo { padding-top: 112px; }
   .hero__local { margin-bottom: 20px; font-size: .8125rem; }
   .hero__titulo { font-size: clamp(2.05rem, 9vw, 2.6rem); }
