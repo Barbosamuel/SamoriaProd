@@ -8,7 +8,6 @@
   instagram      link do Instagram (deixe "" para esconder)
   formEndpoint   endereço que recebe o formulário em JSON (ex.: um webhook do n8n ou um CRM).
                  Vazio = o formulário abre o WhatsApp com a mensagem já preenchida.
-  mostrarPrecos  true = mostra os valores na página de serviços; false = mostra "Sob consulta"
   gaId           ID do Google Analytics 4 (ex.: "G-XXXXXXX"). Vazio = sem Analytics.
 */
 window.SAMORIA_CONFIG = {
@@ -18,6 +17,5 @@ window.SAMORIA_CONFIG = {
   linkedin: "https://www.linkedin.com/in/samuel-barbosa-soares/",
   instagram: "",
   formEndpoint: "",
-  mostrarPrecos: true,
   gaId: ""
 };

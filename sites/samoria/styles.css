@@ -359,11 +359,6 @@ a.projeto__link:hover h3 { text-decoration-color: var(--dourado); }
 .servico__meta dt { font-size: .8125rem; color: var(--dourado); font-family: var(--fonte-titulo); font-weight: 500; }
 .secao--areia .servico__meta dt { color: var(--dourado-escuro); }
 .servico__meta dd { margin: 4px 0 0; }
-.servico__meta .preco dd { font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.1875rem; font-variant-numeric: tabular-nums; }
-.servico__meta .recorrente dd { font-family: var(--fonte-texto); font-weight: 400; font-size: .9375rem; }
-.preco-consulta { display: none; }
-.sem-precos .preco { display: none; }
-.sem-precos .preco-consulta { display: block; }
 
 .condicoes__grade { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 32px 88px; align-items: start; }
 .condicoes__lista { display: grid; gap: 18px; }

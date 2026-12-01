@@ -28,7 +28,6 @@
     document.querySelectorAll("[data-instagram]").forEach(function (a) { a.href = C.instagram; });
     document.querySelectorAll("[data-instagram-item]").forEach(function (li) { li.hidden = false; });
   }
-  if (C.mostrarPrecos === false) doc.classList.add("sem-precos");
   document.querySelectorAll("[data-ano]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
   /* ---------- Google Analytics (só se configurado) ---------- */
