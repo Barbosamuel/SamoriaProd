@@ -1,7 +1,7 @@
 /*
   Configurações do site da Samoria — edite aqui, sem mexer no resto do código.
 
-  whatsapp       número com DDI e DDD, só dígitos (ex.: 5562996200224)
+  whatsapp       número com DDI e DDD, só dígitos (ex.: 5564993279270)
   whatsappTexto  mensagem que já aparece escrita quando a pessoa clica no WhatsApp
   email          e-mail de contato exibido no site
   linkedin       link do LinkedIn (deixe "" para esconder)
@@ -11,7 +11,7 @@
   gaId           ID do Google Analytics 4 (ex.: "G-XXXXXXX"). Vazio = sem Analytics.
 */
 window.SAMORIA_CONFIG = {
-  whatsapp: "5562996200224",
+  whatsapp: "5564993279270",
   whatsappTexto: "Olá! Vim pelo site da Samoria e gostaria de conversar sobre uma solução para a minha empresa.",
   email: "contato@samoria.com.br",
   linkedin: "https://www.linkedin.com/in/samuel-barbosa-soares/",
