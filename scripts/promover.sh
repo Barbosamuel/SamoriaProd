@@ -29,7 +29,7 @@ rm -rf "sites/$pasta"
 mkdir -p sites
 cp -r "$homolog/$pasta" "sites/$pasta"
 
-antigo="https://barbosamuel.github.io/SamoriaHomolog/${pasta}"
+antigo="https://previa.samoria.com.br/${pasta}"
 find "sites/$pasta" -type f \( -name '*.html' -o -name '*.xml' -o -name '*.txt' \) \
   -exec sed -i "s|${antigo}|https://${dominio}|g" {} +
 
@@ -51,9 +51,9 @@ NODE
 
 node scripts/gerar-wrangler.mjs
 
-restos=$(grep -rl "github.io" "sites/$pasta" || true)
+restos=$(grep -rl "previa.samoria.com.br\|github.io" "sites/$pasta" || true)
 if [ -n "$restos" ]; then
-  echo "Atenção: ainda há links para github.io em:"; echo "$restos"
+  echo "Atenção: ainda há links para a prévia (previa.samoria.com.br ou github.io) em:"; echo "$restos"
 fi
 echo "Pronto: sites/$pasta → https://$dominio"
 echo "Confira e publique: git add -A && git commit -m \"Publica $pasta em $dominio\" && git push"
