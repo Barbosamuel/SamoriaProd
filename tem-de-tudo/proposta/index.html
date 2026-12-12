@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Proposta Tem de Tudo Lago Azul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: direto e simples, de quem conhece o balcão de uma loja; sem jargão, sem pressão.
+   IDEA: um orçamento da Samoria com duas etapas claras e o total no fim, como a nota de uma obra bem organizada.
+   PICTURE: dois cartões lado a lado (Site + Google, Loja no Mercado Livre) e uma faixa com o total.
+   COLOUR and TYPE: areia, carvão, dourado e sálvia da Samoria; Montserrat e Inter (mesmo padrão das outras propostas).
+   LAYOUT: uma coluna para ler no celular; duas colunas acima de 760px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4efe5,#1b1c1a);--card:light-dark(#fffdf8,#26271f);--ink:light-dark(#1b1c1a,#efe9dc);
+--mute:light-dark(#5d5d53,#b6b0a2);--line:light-dark(#e2d9c6,#3c3d34);--gold:light-dark(#8a6d31,#d2b578);
+--sage:light-dark(#4f6351,#9db09e);--sagebg:light-dark(#e6ece4,#2b3329);--dark:light-dark(#1b1c1a,#0f100e);--darkink:#efe9dc}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(5vw,16px)}
+.price{font-family:Montserrat,system-ui,sans-serif;font-weight:800;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:28px 0 8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:.08em}
+.brand svg{width:30px;height:30px}
+.for{color:var(--mute);font-size:14px}
+.hero{padding:26px 0 6px}
+.hero h1{font-size:clamp(30px,6vw,44px)}
+.hero p{color:var(--mute);max-width:40em;margin:12px 0 0}
+.cta{display:inline-flex;align-items:center;gap:8px;margin-top:18px;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--gold);color:#fff;font-weight:600;text-decoration:none}
+.cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+</style>
+<header class="wrap">
+  <div class="top">
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M23 8c-2-2.5-11-3-12 2s12 5 11 11-10 4-12 1" fill="none" stroke="var(--gold)" stroke-width="4" stroke-linecap="round"/></svg>SAMORIA</div>
+    <div class="for">Proposta para <strong>Rauander · Tem de Tudo Lago Azul</strong> · 07/12/2026</div>
+  </div>
+  <div class="hero">
+    <h1>A loja no Google, na internet e no Mercado Livre, em duas etapas.</h1>
+    <p>O site da Tem de Tudo já tem prévia pronta. Nesta proposta: colocar o site no ar com endereço próprio, ajustar o perfil da loja no Google e abrir a loja no Mercado Livre com 30 produtos. Você contrata tudo de uma vez ou só a primeira etapa.</p>
+    <a class="cta" href="https://previa.samoria.com.br/tem-de-tudo/">Ver a prévia do site</a>
+  </div>
+</header>
+
+<style>
+.plans{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;padding:22px 0 8px}
+@media(min-width:760px){.plans{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 24px}
+.plan.rec{border:2px solid var(--gold);box-shadow:0 18px 40px rgba(60,45,20,.12)}
+.tag{display:inline-block;background:var(--gold);color:#fff;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.tag.two{background:var(--sage)}
+.plan h2{font-size:22px}
+.plan .sub{color:var(--mute);font-size:15px;margin:4px 0 16px}
+.amount{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.amount .price{font-size:clamp(38px,9vw,48px);line-height:1}
+.amount small{color:var(--mute);font-size:14px}
+.then{margin:8px 0 18px;font-size:15px;color:var(--mute)}
+.then b{color:var(--ink)}
+.plan h3{font-size:15px;margin:18px 0 8px;color:var(--gold);letter-spacing:.04em;text-transform:uppercase}
+.plan ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.plan li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;font-size:15px}
+.plan li::before{content:"";width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--sagebg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%235f7361' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.plan ul.keep li::before{background-color:var(--bg);background-image:none;border:2px solid var(--line)}
+.note{margin-top:16px;padding:12px 14px;border-radius:12px;background:var(--sagebg);color:var(--sage);font-size:14px}
+</style>
+<main class="wrap">
+  <section class="plans" aria-label="Etapas da proposta">
+    <article class="plan rec">
+      <span class="tag">Etapa 1</span>
+      <h2>Site e Google: a loja encontrada na internet</h2>
+      <p class="sub">Combo Presença Digital</p>
+      <div class="amount"><span class="price">R$ 897</span><small>pagamento único</small></div>
+      <p class="then">A partir do 2º ano: <b class="price" style="font-weight:700">R$ 149,99/ano</b> pelo site (cerca de R$ 12,50 por mês)</p>
+
+      <h3>O site</h3>
+      <ul>
+        <li>O site da prévia: um endereço só, com os corredores da loja, mapa, horário e fotos</li>
+        <li>A “lista de compras”: o cliente monta o pedido no site e ele chega pronto no seu WhatsApp</li>
+        <li>Botões de WhatsApp em toda a página, para pedir orçamento</li>
+        <li>Endereço próprio (ex.: .com.br) registrado no nome da loja, com o 1º ano incluído</li>
+        <li>Preparado para aparecer nas buscas do Google</li>
+        <li>2 rodadas de ajustes antes de publicar</li>
+      </ul>
+
+      <h3>O Perfil da loja no Google</h3>
+      <ul>
+        <li>Revisão do perfil que aparece no Google e no Maps (o antigo “Google Meu Negócio”): categorias, horários, serviços, fotos e descrição</li>
+        <li>Perfil ligado ao site e ao WhatsApp</li>
+        <li>Guia simples para pedir avaliações aos clientes</li>
+      </ul>
+      <p class="note">Prazo: até 7 dias úteis depois de recebermos a confirmação dos produtos de cada corredor e o acesso ao perfil do Google. As fotos da loja e dos produtos ficam por nossa conta nesta proposta.</p>
+    </article>
+
+    <article class="plan">
+      <span class="tag two">Etapa 2</span>
+      <h2>Loja pronta no Mercado Livre</h2>
+      <p class="sub">Para vender pela internet para o Brasil inteiro</p>
+      <div class="amount"><span class="price">R$ 900</span><small>pagamento único</small></div>
+      <p class="then">Vale para <b>30 produtos</b>. Mais produtos depois: <b class="price" style="font-weight:700">R$ 120</b> a cada 10.</p>
+
+      <h3>O que fazemos</h3>
+      <ul>
+        <li>Abrimos e configuramos a conta do Mercado Livre no nome da loja</li>
+        <li>Configuramos o envio (frete)</li>
+        <li>Cadastramos 30 produtos com fotos, título e descrição pensados para o cliente achar a loja</li>
+        <li>Escolhemos as categorias e sugerimos o preço de cada produto, já contando as taxas do Mercado Livre e o frete</li>
+        <li>Escolhemos os 30 produtos junto com você: os que dão boa margem depois das taxas e são fáceis de enviar</li>
+      </ul>
+
+      <h3>O que continua com a loja</h3>
+      <ul class="keep">
+        <li>Estoque, separação e embalagem dos pedidos</li>
+        <li>Envio, notas fiscais, trocas e devoluções</li>
+      </ul>
+      <p class="note">Prazo: loja do Mercado Livre pronta até 5 de janeiro de 2027, desde que a lista dos 30 produtos (custo, estoque, peso e medidas) e os dados da empresa cheguem a tempo. As fotos dos produtos são tiradas por nós.</p>
+    </article>
+  </section>
+</main>
+
+<style>
+.total{margin:18px 0 6px;background:var(--dark);color:var(--darkink);border-radius:22px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:760px){.total{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);align-items:center;padding:28px 30px}}
+.total .lbl{color:#d2b578;font-family:Montserrat,sans-serif;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.total .big{font-size:clamp(40px,10vw,56px);line-height:1;margin:6px 0 4px;color:#fff}
+.total small{color:#b9b3a5;font-size:14px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.06);font-size:15px;color:#e6e0d2}
+.steps b{font-family:Montserrat,sans-serif;font-weight:800;color:#fff;white-space:nowrap}
+.steps span em{display:block;font-style:normal;color:#b9b3a5;font-size:13px}
+.payment-note{color:var(--mute);font-size:14px;margin:10px 0 0}
+</style>
+<section class="wrap" aria-label="Total e forma de pagamento">
+  <div class="total">
+    <div>
+      <div class="lbl">Para começar com tudo</div>
+      <div class="big price">R$ 1.797</div>
+      <small>Etapa 1 (R$ 897) + Etapa 2 (R$ 900)</small>
+    </div>
+    <ul class="steps" aria-label="Como pagar">
+      <li><span>Entrada, quando você aceitar<em>Pix, metade do total</em></span><b>R$ 898,50</b></li>
+      <li><span>Quando o site e o Google forem ao ar<em>Pix</em></span><b>R$ 448,50</b></li>
+      <li><span>Quando a loja do Mercado Livre estiver pronta<em>Pix</em></span><b>R$ 450,00</b></li>
+    </ul>
+  </div>
+  <p class="payment-note">Se preferir pagar tudo de uma vez por Pix, o valor é o mesmo: R$ 1.797. Se quiser começar só pela Etapa 1, ela custa R$ 897 (Pix à vista, ou R$ 448,50 para começar e R$ 448,50 quando o site for ao ar). Se preferir cartão de crédito, enviamos um link de pagamento (a operadora cobra uma taxa, que é repassada no valor). Nenhum trabalho começa antes do seu “aceito” por mensagem.</p>
+</section>
+
+<style>
+.more{padding:30px 0 10px}
+.more h2{font-size:22px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.box h3{font-size:17px;margin-bottom:6px}
+.box p{margin:0;color:var(--mute);font-size:15px}
+.box p+p{margin-top:8px}
+.box .price{font-size:22px;color:var(--ink);display:block;margin:2px 0 6px}
+.opt{display:inline-block;font-size:12px;font-weight:600;color:var(--sage);background:var(--sagebg);padding:2px 10px;border-radius:999px;margin-bottom:8px}
+.box ul{margin:8px 0 0;padding-left:18px;color:var(--mute);font-size:15px;display:grid;gap:4px}
+.wide{grid-column:1/-1}
+</style>
+<section class="wrap more">
+  <h2>Bom saber</h2>
+  <div class="grid">
+    <div class="box wide">
+      <h3>Custos do Mercado Livre (pagos pela loja, direto ao Mercado Livre)</h3>
+      <p>Não entram no nosso valor. Criar os anúncios é grátis e não existe mensalidade: o Mercado Livre só cobra quando você vende.</p>
+      <ul>
+        <li><b>Comissão por venda:</b> em geral entre 10% e 19% do valor vendido, conforme a categoria e o tipo de anúncio.</li>
+        <li><b>Itens abaixo de R$ 79:</b> pagam também um pequeno custo por unidade, que depende do tipo de envio e do peso.</li>
+        <li><b>Frete:</b> conforme o peso e o tamanho do produto.</li>
+      </ul>
+      <p>Valores conferidos em dezembro de 2026; o Mercado Livre pode mudar as regras. Por isso sugerimos o preço de cada produto já com essas taxas dentro da conta.</p>
+    </div>
+    <div class="box">
+      <h3>O que a anuidade do site cobre</h3>
+      <p>A partir do 2º ano: site sempre no ar, cadeado de segurança, acompanhamento e até 2 ajustes pequenos por ano (texto, telefone, horário ou foto). O endereço do site fica no nome da loja; do 2º ano em diante, a renovação dele (R$ 40/ano) é paga direto ao Registro.br.</p>
+    </div>
+    <div class="box">
+      <span class="opt">Opcional</span>
+      <h3>Plano mensal: o site sempre atualizado</h3>
+      <span class="price">R$ 89/mês</span>
+      <p>No lugar da anuidade. Todo mês você pode pedir mudanças (até 1 hora de trabalho): produtos novos, fotos, avisos, promoções. Os seus pedidos têm prioridade.</p>
+    </div>
+    <div class="box wide">
+      <span class="opt">Opcional, para depois</span>
+      <h3>Cuidar da loja do Mercado Livre todo mês</h3>
+      <p>Não está incluído nos valores acima. Quando a loja estiver no ar, nós cuidamos dela: ajustamos anúncios e preços, respondemos as perguntas dos compradores em horário comercial, acompanhamos a reputação da loja, cadastramos até 10 produtos novos por mês e mandamos um relatório mensal. Você escolhe uma das duas formas de pagar:</p>
+    </div>
+    <div class="box">
+      <h3>Forma A: valor fixo</h3>
+      <span class="price">R$ 700/mês</span>
+      <p>Você sabe quanto paga todo mês, venda muito ou pouco. Mais simples de controlar.</p>
+    </div>
+    <div class="box">
+      <h3>Forma B: parte fixa + parte das vendas</h3>
+      <span class="price">R$ 450/mês + 3% das vendas líquidas</span>
+      <p>Se a loja vende mais, a nossa parte cresce junto; se vende menos, você paga menos. “Vendas líquidas” é o que sobra da venda depois da comissão do Mercado Livre, do frete pago pela loja e das devoluções. Com acesso aos relatórios da loja.</p>
+    </div>
+    <div class="box wide">
+      <p><b>Nos 3 primeiros meses vale só o valor fixo de R$ 700</b> (ainda não há números reais de venda). Depois, com os números na mão, você mantém a Forma A ou passa para a Forma B, e revisamos juntos.</p>
+    </div>
+    <div class="box wide">
+      <span class="opt">Opcional, etapa 4</span>
+      <h3>Atendente no WhatsApp da loja</h3>
+      <span class="price">R$ 1.990 para instalar + R$ 297/mês</span>
+      <p>Um assistente que responde os clientes no WhatsApp da loja, a qualquer hora: horário de funcionamento, endereço, se tem determinado produto, pedido de orçamento. Quando o assunto é de gente (negociar, tirar dúvida difícil), ele chama você. A loja pode ser a primeira a usar, por isso entramos no valor mais baixo da faixa.</p>
+      <ul>
+        <li><b>Mensalidade:</b> acompanhamento, melhorias nas respostas e suporte.</li>
+        <li><b>Custos de terceiros, pagos direto pela loja:</b> o WhatsApp oficial (a Meta cobra por conversa iniciada pela loja; as respostas aos clientes que chamam primeiro têm custo baixo ou zero, conforme as regras do momento) e o uso da inteligência artificial, que costuma ser de poucos reais por mês neste porte. Mostramos o valor estimado antes de ligar.</li>
+        <li><b>Antes de começar:</b> conferimos como colocar o número da loja no WhatsApp oficial sem perder o aplicativo que vocês usam hoje.</li>
+      </ul>
+    </div>
+    <div class="box wide">
+      <span class="opt">Opcional, etapa 5</span>
+      <h3>Anúncios no Instagram e no Facebook</h3>
+      <span class="price">R$ 490 para configurar + R$ 700/mês</span>
+      <p>Anúncios para quem mora em Três Ranchos e região (e na temporada de lago), levando o cliente para o WhatsApp da loja ou para os produtos. Sugerimos começar só depois que o site, o Google e o Mercado Livre estiverem no ar, para os anúncios terem para onde levar o cliente.</p>
+      <ul>
+        <li><b>Verba dos anúncios:</b> paga pela loja direto à Meta, fora dos nossos valores. Gestão incluída para verba de até R$ 1.500/mês. Um começo prudente costuma ser de R$ 300 a R$ 600/mês, a combinar com você.</li>
+        <li><b>O que fazemos:</b> configurar a conta de anúncios no nome da loja, criar os anúncios, acompanhar e ajustar durante o mês e enviar um relatório simples.</li>
+        <li><b>Não incluso:</b> criação de posts e fotos para o Instagram da loja.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>O que preciso de vocês</h3>
+      <ul>
+        <li>Acesso à loja para tirarmos as fotos dos produtos (nesta proposta, as fotos são por nossa conta)</li>
+        <li>Confirmação dos produtos de cada corredor do site</li>
+        <li>Para os 30 produtos: preço de custo, estoque, peso e medidas</li>
+        <li>Dados da empresa para abrir a conta no Mercado Livre</li>
+        <li>Acesso ao perfil da loja no Google</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Fora do total e limites</h3>
+      <p>O atendente no WhatsApp e os anúncios aparecem acima como etapas opcionais: não estão no total de R$ 1.797 e só começam se você aprovar, cada um por mensagem.</p>
+      <p>Se surgir algo fora do combinado, é cobrado à parte (R$ 120 por hora de trabalho), sempre com a sua aprovação antes.</p>
+    </div>
+  </div>
+  <p style="color:var(--mute);font-size:14px;margin:16px 0 0">Tudo fica no nome da loja: o endereço do site, o perfil do Google e a conta do Mercado Livre. Se decidir não seguir, a prévia é retirada do ar e as informações que reunimos são apagadas.</p>
+</section>
+
+<style>
+.next{background:var(--dark);color:var(--darkink);margin-top:26px}
+.next .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding-top:30px;padding-bottom:30px}
+@media(min-width:760px){.next .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center}}
+.next h2{font-size:26px;color:#d2b578}
+.next ol{margin:0;padding-left:20px;color:#d6d0c2;display:grid;gap:6px}
+</style>
+<section class="next">
+  <div class="wrap">
+    <h2>Como seguimos</h2>
+    <ol>
+      <li>Você me responde no WhatsApp: “aceito” e se quer as duas etapas ou só a primeira.</li>
+      <li>Pagamento da entrada e envio do que preciso (lista dos 30 produtos, dados da empresa); combinamos o dia de tirar as fotos.</li>
+      <li>Colocamos o site e o Google no ar, com a sua aprovação antes de publicar.</li>
+      <li>Abrimos a loja no Mercado Livre, e você confere os 30 produtos antes de começar a vender.</li>
+    </ol>
+  </div>
+</section>
+
+<style>
+footer{padding:30px 0 40px}
+footer .wrap{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:15px}
+footer strong{color:var(--ink)}
+footer a{color:var(--gold);font-weight:600}
+</style>
+<footer>
+  <div class="wrap">
+    <div><strong>Samuel Barbosa · Samoria</strong><br>Catalão-GO · atendimento presencial na região</div>
+    <div>WhatsApp (64) 99327-9270<br><a href="https://samoria.com.br">samoria.com.br</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

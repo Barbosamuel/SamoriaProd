@@ -1,0 +1,13 @@
+# Tem de Tudo Lago Azul
+
+> Loja de ferragens, materiais de construção e agropecuária em Três Ranchos, Goiás. Vende ferramentas, material elétrico e hidráulico, peças de moto, óleo náutico, produtos para piscina, caça e pesca e produtos agropecuários. Atendimento no balcão e pelo WhatsApp.
+
+Endereço: Av. Cel. Levino Lopes, nº 45, Três Ranchos - GO.
+WhatsApp: +55 64 99989-7341
+Instagram: https://www.instagram.com/temde_tudolagoazul/
+
+Para horário de funcionamento e disponibilidade de produtos, confirme pelo WhatsApp: as informações do site podem mudar.
+
+## Páginas
+
+- [Início, produtos por corredor e contato]({{DOMINIO}}/): o que a loja vende, localização no mapa e botão de WhatsApp

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://previa.samoria.com.br/tem-de-tudo/sitemap.xml
